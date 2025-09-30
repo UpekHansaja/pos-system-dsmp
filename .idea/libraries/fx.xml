@@ -1,0 +1,34 @@
+<component name="libraryTable">
+  <library name="fx">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/lib/fx/javafx-swt.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/fx/javafx.base.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/fx/javafx.controls.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/fx/javafx.fxml.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/fx/javafx.graphics.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/fx/javafx.media.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/fx/javafx.swing.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/fx/javafx.web.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/fx/jdk.jsobject.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/fx/jfx.incubator.input.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/fx/jfx.incubator.richtext.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <NATIVE>
+      <root url="file://$PROJECT_DIR$/lib/fx" />
+      <root url="file://$PROJECT_DIR$/lib/fx" />
+      <root url="file://$PROJECT_DIR$/lib/fx" />
+      <root url="file://$PROJECT_DIR$/lib/fx" />
+      <root url="file://$PROJECT_DIR$/lib/fx" />
+      <root url="file://$PROJECT_DIR$/lib/fx" />
+      <root url="file://$PROJECT_DIR$/lib/fx" />
+      <root url="file://$PROJECT_DIR$/lib/fx" />
+      <root url="file://$PROJECT_DIR$/lib/fx" />
+      <root url="file://$PROJECT_DIR$/lib/fx" />
+      <root url="file://$PROJECT_DIR$/lib/fx" />
+      <root url="file://$PROJECT_DIR$/lib/fx" />
+      <root url="file://$PROJECT_DIR$/lib/fx" />
+    </NATIVE>
+    <SOURCES />
+  </library>
+</component>
